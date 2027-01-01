@@ -7,6 +7,7 @@ name = "ai-video-factory"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "numpy" },
     { name = "pillow" },
     { name = "pydantic" },
     { name = "typer" },
@@ -30,6 +31,7 @@ dev = [
 requires-dist = [
     { name = "google-api-python-client", marker = "extra == 'youtube'", specifier = ">=2.0,<3" },
     { name = "google-auth-oauthlib", marker = "extra == 'youtube'", specifier = ">=1.2,<2" },
+    { name = "numpy", specifier = ">=1.26" },
     { name = "openai-whisper", marker = "extra == 'whisper'", specifier = ">=20240930" },
     { name = "pillow", specifier = ">=10" },
     { name = "pydantic", specifier = ">=2.12,<3" },
